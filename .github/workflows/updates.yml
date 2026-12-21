@@ -12,7 +12,7 @@ jobs:
           latexmk_use_xelatex: true
           root_file: ChristmasCarols.tex
       - name: Upload to Workflow tab
-        uses: actions/upload-artifact@v2
+        uses: actions/upload-artifact@v4
         with:
           name: Stockton Carols
           path: ChristmasCarols.pdf
