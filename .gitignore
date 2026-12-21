@@ -8,3 +8,4 @@ graveyard/
 *.synctex.gz
 *.toc
 *.xdv
+*.out
